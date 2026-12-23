@@ -3,12 +3,10 @@
 #!openUrl = https://ippure.com/
 #!author = sooyaaabo[https://github.com/sooyaaabo]
 #!tag = 功能增强
-#!system = 
-#!system_version = 
 #!loon_version = 3.3.7(921)
-#!homepage = https://github.com/sooyaaabo/Loon/blob/main/README.md
+#!homepage = https://github.com/facelessgit/iosrule_script
 #!icon = https://raw.githubusercontent.com/olekvist/iOS_proxy/main/Loon/sooyaabo/Icon/App-Icon/IPPure.png
-#!date = 2025-12-16 20:00
+#!date = 2026-12-23 11:30
 
 [Script]
-generic script-path = https://raw.githubusercontent.com/olekvist/iOS_proxy/main/Loon/sooyaabo/Script/IPPure/IPPure.js, timeout = 10, tag = IPPure, img-url = leaf
+generic script-path = https://raw.githubusercontent.com/facelessgit/iosrule_script/main/IPPure.js, timeout = 10, tag = IPPure, img-url = leaf
